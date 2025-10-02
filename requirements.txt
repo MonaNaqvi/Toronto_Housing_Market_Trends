@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+jupyter
+notebook
+folium
+geopandas
+scikit-learn
